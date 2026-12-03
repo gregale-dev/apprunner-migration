@@ -4,7 +4,7 @@ This Node.js catalog API shows how to compare two deployments before switching
 a test client. It has no AWS credentials, real records, or database
 dependencies.
 
-[Compare AWS App Runner alternatives](https://gregale.dev/articles/aws-app-runner-alternatives).
+[Read the Gregale guide](https://gregale.dev/articles/migrate-aws-app-runner-service).
 
 ## Run locally
 
